@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded catalogue, database, archives and media
+/backend/data/
+
+# Node.js and Next.js
+node_modules/
+.next/
+/frontend/out/
+/frontend/build/
+/frontend/dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.playwright-mcp/
+.idea/
